@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- 顶部动态渐变波浪 Banner (capsule-render) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1B4F72,100:2563EB&height=190&section=header&text=Zhichao%20Zhang&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Biomedical%20Engineering%20%40%20NUC%20%7C%20AI%20Agent%20Workflows%20%26%20Hardware&descAlignY=63&descSize=15&animation=fadeIn" alt="Header Banner"/>
+<!-- 顶部自托管动态渐变波浪 Banner（永不挂、免受外部代理限流） -->
+<img width="100%" src="./assets/header-banner.svg" alt="Zhichao Zhang Header Banner"/>
 
 <!-- 动态打字机标语 (readme-typing-svg) -->
 <a href="https://github.com/zzcofnuc">
@@ -99,5 +99,5 @@
 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1B4F72,100:0F172A&height=100&section=footer" alt="Footer Banner"/>
+  <img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner"/>
 </div>

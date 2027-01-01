@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 顶部自托管极昼磨砂极光 Header SVG（永不挂、免受外部代理限流） -->
-<img width="100%" src="./assets/header-aurora.svg" alt="Zhichao Zhang Header Banner"/>
+<img width="100%" src="./assets/header.svg" alt="Zhichao Zhang Header Banner"/>
 
 <!-- 动态打字机标语 (readme-typing-svg) -->
 <a href="https://github.com/zzcofnuc">

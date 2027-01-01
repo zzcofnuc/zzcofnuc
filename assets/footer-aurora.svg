@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Zhichao Zhang - Porcelain Aurora Footer Strip">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF4FB"/>
+    </linearGradient>
+    <radialGradient id="fGlowL" cx="12%" cy="50%" r="24%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fGlowR" cx="88%" cy="50%" r="24%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="72" fill="url(#fBg)"/>
+    <rect width="1200" height="72" fill="url(#fGlowL)"/>
+    <rect width="1200" height="72" fill="url(#fGlowR)"/>
+    <!-- Symmetric 2.6px Bottom Spectrum Hairline (Bookend with Header) -->
+    <rect x="0" y="69.4" width="1200" height="2.6" fill="url(#fAccent)"/>
+
+    <!-- Subtle Flanking Signal Nodes -->
+    <line x1="52" y1="36" x2="210" y2="36" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="216" cy="36" r="3" fill="#2563EB"/>
+
+    <text x="600" y="40" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#475569" letter-spacing="1.4">
+      BUILD · VERIFY · ITERATE  —  ZHICHAO ZHANG (@zzcofnuc)
+    </text>
+
+    <circle cx="984" cy="36" r="3" fill="#0D9488"/>
+    <line x1="990" y1="36" x2="1148" y2="36" stroke="#CBD5E1" stroke-width="1"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="12" fill="none" stroke="#D5DEE8" stroke-width="1.2"/>
+</svg>

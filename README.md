@@ -37,7 +37,7 @@
 
 | 领域 | 项目 / 实践 | 核心亮点与真实成果 |
 | :--- | :--- | :--- |
-| **AI Agent** | **「筹策」数学智能体（ProofGraph-TIR）** | 挑战杯“揭榜挂帅”人工智能赛道**全国三等奖**（队长）。构建「题型识别 → 路线提示 → 多候选生成 → 本地计算校验 → 候选筛选与记录」六阶段推理与本地验证闭环，围绕评测日志归因持续迭代优化中。 |
+| **AI Agent** | **「筹策」可信数学推理与导学系统（ProofGraph-TIR）** | 挑战杯“揭榜挂帅”人工智能赛道**全国三等奖**（队长，已与**上海人工智能实验室签订协议拟上线书生·端砚平台**），现作为 2027 大创项目持续演进。构建动态证明图增量修复内核（30 例合成图修复代价较全量重算降 **68.03%**）、**WSL2+bwrap 无网隔离沙箱**（19 条逃逸 100% 拦截）、**SymPy / Z3 / Lean 4.24.0 Core** 神经符号核验及 **Electron+React+SSE** 双模式桌面工作台（490 条事件 100% 确定性回放，300 项防剧透导学探针 **0 泄露**，305 题公开基准，3,610 项自动化测试通过）。 |
 | **AI Workflow** | **多 Agent 协同研发流 & 自建 Skills 体系** | 主导搭建跨工具分工审查闭环（Antigravity 统筹与审查 + Codex 实现）及 5+ 项垂直 Skills（代表项：`chouce-check` 证明核查、`chouce-repair` / `chouce-666` 日志归因与修复验证、`chuangye-ppt`、`shenbaoshu`）。 |
 | **Biomed & AFE** | **单通道心音模拟前端与抗发声干扰研究** | 独立完成心音前置放大电路 Multisim 仿真、PCB 制板焊接与 OLED 实机出波；自主发现说话体表干扰痛点并组织 3 名受试者实机采集，60 例公开心音数字叠加盲评中多子带门控模型 **C@10 提升 11.82～21.18 个百分点**（论文 v3 稿审阅中）。 |
 | **Hardware** | **同步升降压四层 PCB 商业布线交付** | 依据客户同步升降压电源原理图，使用嘉立创 EDA 独立完成四层 PCB 布局布线（兼顾大电流路径、开关回路与 EMI 考量），通过 DRC 校验并已投板生产交付使用。 |
@@ -46,12 +46,14 @@
 
 ### 🧰 Tech Stack & Hardware Bench
 
-**AI Agent & Evaluation**
+**AI Agent & Neuro-Symbolic Verification**
 <p>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-1D4ED8?style=flat-square" alt="Prompt"/>
-  <img src="https://img.shields.io/badge/Agent%20Skills-1D4ED8?style=flat-square" alt="Skills"/>
-  <img src="https://img.shields.io/badge/Multi--Agent%20Review-1D4ED8?style=flat-square" alt="Multi-Agent"/>
-  <img src="https://img.shields.io/badge/Eval%20%26%20Badcase%20Analysis-1D4ED8?style=flat-square" alt="Eval"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/ProofGraph--TIR-1D4ED8?style=flat-square" alt="ProofGraph"/>
+  <img src="https://img.shields.io/badge/SymPy%20%7C%20Z3%20%7C%20Lean%204-1D4ED8?style=flat-square" alt="Neuro-Symbolic"/>
+  <img src="https://img.shields.io/badge/WSL2%2Bbwrap-1D4ED8?style=flat-square" alt="Sandbox"/>
+  <img src="https://img.shields.io/badge/Electron%2BSSE-0284C7?style=flat-square" alt="Studio"/>
+  <img src="https://img.shields.io/badge/Agent%20Skills%20(5%2B)-4F46E5?style=flat-square" alt="Skills"/>
   <img src="https://img.shields.io/badge/Claude%20Code-111827?style=flat-square" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/Codex-111827?style=flat-square" alt="Codex"/>
   <img src="https://img.shields.io/badge/Antigravity-111827?style=flat-square" alt="Antigravity"/>

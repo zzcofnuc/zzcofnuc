@@ -15,6 +15,9 @@
   <img src="https://img.shields.io/badge/NUC-Biomedical%20Engineering%20(2028)-1B4F72?style=flat-square" alt="Education"/>
   <img src="https://img.shields.io/badge/CIE%20Certified-PCB%20Layout%20Engineer-0F766E?style=flat-square" alt="PCB Cert"/>
   <img src="https://img.shields.io/badge/Challenge%20Cup%20AI-National%203rd%20Prize-1D4ED8?style=flat-square" alt="Award"/>
+  <a href="https://zzcofnuc.github.io/proofgraph-showcase/">
+    <img src="https://img.shields.io/badge/ProofGraph--TIR-Live%20Showcase-0284C7?style=flat-square" alt="ProofGraph Showcase"/>
+  </a>
   <a href="mailto:3168850239@qq.com">
     <img src="https://img.shields.io/badge/Email-3168850239%40qq.com-334155?style=flat-square&logo=maildotru&logoColor=white" alt="Email"/>
   </a>
@@ -37,7 +40,7 @@
 
 | 领域 | 项目 / 实践 | 核心亮点与真实成果 |
 | :--- | :--- | :--- |
-| **AI Agent** | **「筹策」可信数学推理与导学系统（ProofGraph-TIR）** | 挑战杯“揭榜挂帅”人工智能赛道**全国三等奖**（队长，已与**上海人工智能实验室签订协议拟上线书生·端砚平台**），现作为 2027 大创项目持续演进。构建动态证明图增量修复内核（30 例合成图修复代价较全量重算降 **68.03%**）、**WSL2+bwrap 无网隔离沙箱**（19 条逃逸 100% 拦截）、**SymPy / Z3 / Lean 4.24.0 Core** 神经符号核验及 **Electron+React+SSE** 双模式桌面工作台（490 条事件 100% 确定性回放，300 项防剧透导学探针 **0 泄露**，305 题公开基准，3,610 项自动化测试通过）。 |
+| **AI Agent** | **[「筹策」ProofGraph-TIR](https://zzcofnuc.github.io/proofgraph-showcase/)**<br/>[🌐 Live Showcase](https://zzcofnuc.github.io/proofgraph-showcase/) · [📦 Showcase Repo](https://github.com/zzcofnuc/proofgraph-showcase) | 挑战杯“揭榜挂帅”AI 赛道**全国三等奖**（队长，协议拟上线**上海人工智能实验室书生·端砚平台**），2027 大创持续演进。设计三态见证仲裁（拦下验证脚本漏根将正解 `94` 误驳为 `71`）与 AND-OR 动态证明图局部修复（30 例合成图代价降 **68.03%**）、**WSL2+bwrap 无网只读沙箱**（19/19 逃逸拦截）、**SymPy / Z3 / Lean 4.24.0 Core** 核验及 **Electron+React+SSE** 双模式桌面端（服务端 `StudentView` 物理防剧透 300 探针 **0 泄露**，305 题基准）。 |
 | **AI Workflow** | **多 Agent 协同研发流 & 自建 Skills 体系** | 主导搭建跨工具分工审查闭环（Antigravity 统筹与审查 + Codex 实现）及 5+ 项垂直 Skills（代表项：`chouce-check` 证明核查、`chouce-repair` / `chouce-666` 日志归因与修复验证、`chuangye-ppt`、`shenbaoshu`）。 |
 | **Biomed & AFE** | **单通道心音模拟前端与抗发声干扰研究** | 独立完成心音前置放大电路 Multisim 仿真、PCB 制板焊接与 OLED 实机出波；自主发现说话体表干扰痛点并组织 3 名受试者实机采集，60 例公开心音数字叠加盲评中多子带门控模型 **C@10 提升 11.82～21.18 个百分点**（论文 v3 稿审阅中）。 |
 | **Hardware** | **同步升降压四层 PCB 商业布线交付** | 依据客户同步升降压电源原理图，使用嘉立创 EDA 独立完成四层 PCB 布局布线（兼顾大电流路径、开关回路与 EMI 考量），通过 DRC 校验并已投板生产交付使用。 |
